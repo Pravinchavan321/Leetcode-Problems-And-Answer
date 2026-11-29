@@ -1,60 +1,47 @@
 class Solution {
-    static class UnionFind {
-        int[] parent;
-
-        public UnionFind(int n) {
-            parent = new int[n];
-            for (int i = 0; i < n; i++) {
-                parent[i] = i;
-            }
-        }
-
-        public int find(int i) {
-            if (parent[i] == i)
-                return i;
-            return parent[i] = find(parent[i]);
-        }
-
-        public void unite(int i, int j) {
-            int rootI = find(i);
-            int rootJ = find(j);
-            if (rootI != rootJ) {
-                parent[rootI] = rootJ;
-            }
-        }
-    }
-
     public boolean[] friendRequests(int n, int[][] restrictions, int[][] requests) {
-        UnionFind uf = new UnionFind(n);
-        boolean[] result = new boolean[requests.length];
-
+        int[] parent = new int[n];
+        int[] rank = new int[n];
+        for (int i = 0; i < n; i++) parent[i] = i;
+        boolean[] ans = new boolean[requests.length];
         for (int i = 0; i < requests.length; i++) {
-            int rootU = uf.find(requests[i][0]);
-            int rootV = uf.find(requests[i][1]);
-
-            if (rootU == rootV) {
-                result[i] = true;
+            int u = requests[i][0], v = requests[i][1];
+            int pu = find(parent, u), pv = find(parent, v);
+            if (pu == pv) {
+                ans[i] = true;
                 continue;
             }
-
-            boolean canConnect = true;
-            for (int[] res : restrictions) {
-                int rootX = uf.find(res[0]);
-                int rootY = uf.find(res[1]);
-                if ((rootU == rootX && rootV == rootY) || (rootU == rootY && rootV == rootX)) {
-                    canConnect = false;
+            boolean ok = true;
+            for (int[] r : restrictions) {
+                int x = find(parent, r[0]), y = find(parent, r[1]);
+                if ((x == pu && y == pv) || (x == pv && y == pu)) {
+                    ok = false;
                     break;
                 }
             }
-
-            if (canConnect) {
-                uf.unite(rootU, rootV);
-                result[i] = true;
+            if (ok) {
+                unite(parent, rank, u, v);
+                ans[i] = true;
             } else {
-                result[i] = false;
+                ans[i] = false;
             }
         }
-
-        return result;
+        return ans;
+    }
+    private int find(int[] parent, int x) {
+        while (parent[x] != x) {
+            parent[x] = parent[parent[x]];
+            x = parent[x];
+        }
+        return x;
+    }
+    private void unite(int[] parent, int[] rank, int a, int b) {
+        a = find(parent, a); b = find(parent, b);
+        if (a == b) return;
+        if (rank[a] < rank[b]) {
+            int t = a; a = b; b = t;
+        }
+        parent[b] = a;
+        if (rank[a] == rank[b]) rank[a]++;
     }
 }
