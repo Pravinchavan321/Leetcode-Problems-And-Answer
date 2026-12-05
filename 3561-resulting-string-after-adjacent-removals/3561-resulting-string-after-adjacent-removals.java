@@ -1,18 +1,19 @@
 class Solution {
     public String resultingString(String s) {
-        StringBuilder res = new StringBuilder();
-        for (int i = 0; i < s.length(); i++) {
-            char ch = s.charAt(i);
-            int len = res.length();
-            if (len > 0) {
-                int d = Math.abs(res.charAt(len - 1) - ch);
-                if (d == 1 || d == 25) {
-                    res.setLength(len - 1);
-                    continue;
-                }
+        StringBuilder stack = new StringBuilder();
+
+        for (char ch : s.toCharArray()) {
+            int top = stack.length() - 1;
+
+            if (top >= 0 &&
+                    (Math.abs(stack.charAt(top) - ch) == 1 ||
+                            Math.abs(stack.charAt(top) - ch) == 25)) {
+                stack.deleteCharAt(top);
+            } else {
+                stack.append(ch);
             }
-            res.append(ch);
         }
-        return res.toString();
+
+        return stack.toString();
     }
 }
