@@ -1,29 +1,55 @@
 class Solution {
     public int longestArithmetic(int[] nums) {
-        int n = nums.length, m = n + 1;
-        double[] d = new double[m];
-        d[0] = d[n] = Double.NaN; // sentinels
-        for (int j = 1; j < n; j++)
-            d[j] = nums[j] - nums[j - 1];
+        int n = nums.length;
 
-        int[] left = new int[m], right = new int[m];
-        Arrays.fill(left, 1);
-        Arrays.fill(right, 1);
-        for (int j = 1; j < m; j++)
-            if (d[j] == d[j - 1])
-                left[j] = left[j - 1] + 1;
-        for (int j = m - 2; j >= 0; j--)
-            if (d[j] == d[j + 1])
-                right[j] = right[j + 1] + 1;
+        if (n <= 2)
+            return n;
 
-        int ans = Arrays.stream(left).max().getAsInt() + 1; // a run and one free difference
-        for (int j = 1; j < m - 2; j++) {
-            double s = d[j] + d[j + 1]; // j replaced: both difs become s / 2
-            int l = 2 * d[j - 1] == s ? left[j - 1] : 0;
-            int r = 2 * d[j + 2] == s ? right[j + 2] : 0;
-            ans = Math.max(ans, l + 2 + r);
+        int res = 2, l = 0;
+        long d = (long) nums[1] - nums[0];
+        int r = 2;
+
+        while (r < n) {
+            long d2 = (long) nums[r] - nums[r - 1];
+
+            if (d2 == d) {
+                r++;
+                continue;
+            }
+
+            if (r + 1 < n &&
+                    (long) nums[r + 1] - nums[r - 1] == 2 * d) {
+                int i = r + 2;
+
+                while (i < n &&
+                        (long) nums[i] - nums[i - 1] == d) {
+                    i++;
+                }
+
+                res = Math.max(res, i - l);
+
+                if (i > r + 2) {
+                    l = r + 1;
+                    r = i;
+                    continue;
+                }
+            } else if (l > 1 &&
+                    (long) nums[l] - nums[l - 2] == 2 * d) {
+                res = Math.max(res, r - l + 2);
+            } else {
+                res = Math.max(res, r - l + 1);
+            }
+
+            d = d2;
+            l = r - 1;
+            r++;
         }
 
-        return Math.min(ans, n - 1) + 1;
+        if (l > 1 && (long) nums[l] - nums[l - 2] == 2 * d)
+            res = Math.max(res, n - l + 2);
+        else
+            res = Math.max(res, n - l + (l > 0 ? 1 : 0));
+
+        return res;
     }
 }
