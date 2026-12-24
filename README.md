@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/Pravinchavan321/Leetcode-Problems-And-Answer/tree/master/0189-rotate-array) |
 | [0223-rectangle-area](https://github.com/Pravinchavan321/Leetcode-Problems-And-Answer/tree/master/0223-rectangle-area) |
 | [0227-basic-calculator-ii](https://github.com/Pravinchavan321/Leetcode-Problems-And-Answer/tree/master/0227-basic-calculator-ii) |
+| [0319-bulb-switcher](https://github.com/Pravinchavan321/Leetcode-Problems-And-Answer/tree/master/0319-bulb-switcher) |
 | [0367-valid-perfect-square](https://github.com/Pravinchavan321/Leetcode-Problems-And-Answer/tree/master/0367-valid-perfect-square) |
 | [0371-sum-of-two-integers](https://github.com/Pravinchavan321/Leetcode-Problems-And-Answer/tree/master/0371-sum-of-two-integers) |
 | [0445-add-two-numbers-ii](https://github.com/Pravinchavan321/Leetcode-Problems-And-Answer/tree/master/0445-add-two-numbers-ii) |
@@ -1172,4 +1173,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Pravinchavan321/Leetcode-Problems-And-Answer/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Pravinchavan321/Leetcode-Problems-And-Answer/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
