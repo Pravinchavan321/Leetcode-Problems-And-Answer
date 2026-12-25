@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0509-fibonacci-number](https://github.com/Pravinchavan321/Leetcode-Problems-And-Answer/tree/master/0509-fibonacci-number) |
 | [0598-range-addition-ii](https://github.com/Pravinchavan321/Leetcode-Problems-And-Answer/tree/master/0598-range-addition-ii) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Pravinchavan321/Leetcode-Problems-And-Answer/tree/master/0628-maximum-product-of-three-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/Pravinchavan321/Leetcode-Problems-And-Answer/tree/master/0672-bulb-switcher-ii) |
 | [0788-rotated-digits](https://github.com/Pravinchavan321/Leetcode-Problems-And-Answer/tree/master/0788-rotated-digits) |
 | [0836-rectangle-overlap](https://github.com/Pravinchavan321/Leetcode-Problems-And-Answer/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/Pravinchavan321/Leetcode-Problems-And-Answer/tree/master/0877-stone-game) |
@@ -661,6 +662,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0137-single-number-ii](https://github.com/Pravinchavan321/Leetcode-Problems-And-Answer/tree/master/0137-single-number-ii) |
 | [0371-sum-of-two-integers](https://github.com/Pravinchavan321/Leetcode-Problems-And-Answer/tree/master/0371-sum-of-two-integers) |
 | [0645-set-mismatch](https://github.com/Pravinchavan321/Leetcode-Problems-And-Answer/tree/master/0645-set-mismatch) |
+| [0672-bulb-switcher-ii](https://github.com/Pravinchavan321/Leetcode-Problems-And-Answer/tree/master/0672-bulb-switcher-ii) |
 | [0693-binary-number-with-alternating-bits](https://github.com/Pravinchavan321/Leetcode-Problems-And-Answer/tree/master/0693-binary-number-with-alternating-bits) |
 | [0868-binary-gap](https://github.com/Pravinchavan321/Leetcode-Problems-And-Answer/tree/master/0868-binary-gap) |
 | [1386-cinema-seat-allocation](https://github.com/Pravinchavan321/Leetcode-Problems-And-Answer/tree/master/1386-cinema-seat-allocation) |
@@ -786,6 +788,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0637-average-of-levels-in-binary-tree](https://github.com/Pravinchavan321/Leetcode-Problems-And-Answer/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0662-maximum-width-of-binary-tree](https://github.com/Pravinchavan321/Leetcode-Problems-And-Answer/tree/master/0662-maximum-width-of-binary-tree) |
 | [0671-second-minimum-node-in-a-binary-tree](https://github.com/Pravinchavan321/Leetcode-Problems-And-Answer/tree/master/0671-second-minimum-node-in-a-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/Pravinchavan321/Leetcode-Problems-And-Answer/tree/master/0672-bulb-switcher-ii) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/Pravinchavan321/Leetcode-Problems-And-Answer/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [1202-smallest-string-with-swaps](https://github.com/Pravinchavan321/Leetcode-Problems-And-Answer/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Pravinchavan321/Leetcode-Problems-And-Answer/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
@@ -810,6 +813,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0530-minimum-absolute-difference-in-bst](https://github.com/Pravinchavan321/Leetcode-Problems-And-Answer/tree/master/0530-minimum-absolute-difference-in-bst) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/Pravinchavan321/Leetcode-Problems-And-Answer/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0662-maximum-width-of-binary-tree](https://github.com/Pravinchavan321/Leetcode-Problems-And-Answer/tree/master/0662-maximum-width-of-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/Pravinchavan321/Leetcode-Problems-And-Answer/tree/master/0672-bulb-switcher-ii) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/Pravinchavan321/Leetcode-Problems-And-Answer/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [1096-brace-expansion-ii](https://github.com/Pravinchavan321/Leetcode-Problems-And-Answer/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Pravinchavan321/Leetcode-Problems-And-Answer/tree/master/1202-smallest-string-with-swaps) |
